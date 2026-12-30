@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.png" alt="Aravind Kumar Arigela — GenAI Engineer · FinTech, portrait in arch frame" width="100%"/>
+<img src="./assets/Create_GitHub_profile_banner_88483e02.png" alt="Aravind Kumar Arigela — GenAI Engineer · FinTech, portrait in arch frame" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=820&lines=Building+GenAI+products+with+Python+%26+SQL;RAG+%7C+MCP+%7C+LangGraph+%7C+Agentic+AI;FinTech+%C3%97+AI+%E2%80%94+turning+data+into+decisions" alt="Typing introduction"/>
 
