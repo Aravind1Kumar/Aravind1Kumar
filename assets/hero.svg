@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Aravind Kumar Arigela — GenAI Engineer, FinTech">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0508"/>
+      <stop offset="45%" stop-color="#3d0a14"/>
+      <stop offset="78%" stop-color="#5c1220"/>
+      <stop offset="100%" stop-color="#2a060d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f6c177"/>
+      <stop offset="55%" stop-color="#e8a04c"/>
+      <stop offset="100%" stop-color="#c96f2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#b03050" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#b03050" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.08" cy="0.95" r="0.5">
+      <stop offset="0%" stop-color="#e8a04c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e8a04c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="4" y="4" width="1192" height="432" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <rect width="1200" height="440" fill="url(#glow)"/>
+    <rect width="1200" height="440" fill="url(#glow2)"/>
+    <g fill="none" stroke="#f6c177" stroke-opacity="0.14">
+      <circle cx="1065" cy="70" r="150"/>
+      <circle cx="1065" cy="70" r="105"/>
+      <circle cx="1065" cy="70" r="62"/>
+      <path d="M-40 392 C 260 330, 420 430, 700 378 S 1080 330, 1260 386" stroke-width="1.5"/>
+      <path d="M-40 414 C 280 356, 460 448, 730 400 S 1100 356, 1260 408" stroke-width="1.5"/>
+    </g>
+    <g fill="#f6c177">
+      <circle cx="1052" cy="58" r="3" opacity="0.9"/><circle cx="1118" cy="118" r="2.4" opacity="0.7"/>
+      <circle cx="982" cy="142" r="2" opacity="0.6"/><circle cx="92" cy="66" r="2.4" opacity="0.55"/>
+      <circle cx="150" cy="112" r="1.8" opacity="0.45"/><circle cx="1146" cy="238" r="2.2" opacity="0.55"/>
+    </g>
+    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <rect x="72" y="58" width="252" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f6c177" stroke-opacity="0.45"/>
+      <circle cx="94" cy="75" r="5" fill="#7ee787"/>
+      <text x="108" y="80" font-size="14.5" font-weight="600" letter-spacing="2.2" fill="#f3d9c8">OPEN TO COLLABORATE</text>
+      <text x="70" y="168" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="0.5">Aravind Kumar</text>
+      <text x="70" y="238" font-size="64" font-weight="800" fill="url(#gold)" letter-spacing="0.5">Arigela</text>
+      <rect x="72" y="262" width="72" height="5" rx="2.5" fill="url(#gold)"/>
+      <text x="160" y="274" font-size="26" font-weight="700" fill="#ffe9d6">GenAI Engineer  ·  FinTech</text>
+      <text x="72" y="312" font-size="19" fill="#e8c4bb">MSc FinTech, University of Chester — building RAG, MCP &amp; LangGraph</text>
+      <text x="72" y="340" font-size="19" fill="#e8c4bb">systems that turn financial data into decisions.</text>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">
+      <g><rect x="72" y="366" width="118" height="40" rx="20" fill="#3776AB"/><text x="131" y="392" fill="#ffffff">🐍 Python</text></g>
+      <g><rect x="202" y="366" width="92" height="40" rx="20" fill="#336791"/><text x="248" y="392" fill="#ffffff">🗄 SQL</text></g>
+      <g><rect x="306" y="366" width="92" height="40" rx="20" fill="#c2410c"/><text x="352" y="392" fill="#ffffff">📚 RAG</text></g>
+      <g><rect x="410" y="366" width="92" height="40" rx="20" fill="#6d28d9"/><text x="456" y="392" fill="#ffffff">🔌 MCP</text></g>
+      <g><rect x="514" y="366" width="152" height="40" rx="20" fill="#15803d"/><text x="590" y="392" fill="#ffffff">🕸 LangGraph</text></g>
+      <g><rect x="678" y="366" width="128" height="40" rx="20" fill="#0a66c2"/><text x="742" y="392" fill="#ffffff">in LinkedIn</text></g>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+      <circle cx="1058" cy="196" r="86" fill="#ffffff" fill-opacity="0.05" stroke="#f6c177" stroke-opacity="0.5" stroke-width="1.5"/>
+      <circle cx="1058" cy="196" r="70" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="330 110" stroke-linecap="round" transform="rotate(-38 1058 196)"/>
+      <text x="1058" y="206" font-size="52" font-weight="800" fill="#ffffff">AK</text>
+      <text x="1058" y="238" font-size="14" font-weight="700" letter-spacing="3" fill="#f6c177">GENAI × FINTECH</text>
+      <text x="1058" y="330" font-size="17" fill="#e8c4bb">github.com/</text>
+      <text x="1058" y="356" font-size="19" font-weight="700" fill="#ffffff">Aravind1Kumar</text>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="432" rx="28" fill="none" stroke="#f6c177" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
