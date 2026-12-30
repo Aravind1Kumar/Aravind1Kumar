@@ -1,8 +1,8 @@
 <div align="center">
 
-<table><tr><td width="69%" bgcolor="#2a060d" align="center" valign="middle"><img src="./assets/hero.svg" alt="Aravind Kumar Arigela — GenAI Engineer · FinTech" width="100%"/></td><td width="31%" bgcolor="#3d0a14" align="center" valign="middle"><br/><table><tr><td bgcolor="#f6c177" align="center"><table><tr><td bgcolor="#2a060d" align="center"><font color="#f6c177">╭─────── ✦ ───────╮</font><br/><img src="https://github.com/Aravind1Kumar.png?size=600" width="215" alt="Aravind Kumar Arigela portrait"/><br/><font color="#f6c177"><b>Aravind Kumar Arigela</b></font><br/><font color="#ffffff">GenAI Engineer · FinTech</font><br/><font color="#f6c177">╰─────── ✦ ───────╯</font></td></tr></table></td></tr></table><br/></td></tr></table>
+<table><tr><td width="62%" bgcolor="#1e0a3c" align="center" valign="middle"><img src="./assets/hero.svg" alt="Aravind Kumar Arigela — GenAI Engineer · FinTech" width="100%"/></td><td width="38%" bgcolor="#2e1065" align="center" valign="middle"><br/><table><tr><td bgcolor="#f6c177" align="center"><table><tr><td bgcolor="#1e0a3c" align="center"><font color="#f6c177">╭─────── ✦ ───────╮</font><br/><img src="https://images.weserv.nl/?url=github.com/Aravind1Kumar.png%3Fsize%3D800&w=560&h=680&fit=cover&mask=ellipse&bg=2e1065" width="300" alt="Aravind Kumar Arigela portrait in arch frame"/><br/><font color="#f6c177"><b>Aravind Kumar Arigela</b></font><br/><font color="#ffffff">GenAI Engineer · FinTech</font><br/><font color="#f6c177">╰─────── ✦ ───────╯</font></td></tr></table></td></tr></table><br/></td></tr></table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=820&lines=Building+GenAI+products+with+Python+%26+SQL;RAG+%7C+MCP+%7C+LangGraph+%7C+Agentic+AI;FinTech+%C3%97+AI+%E2%80%94+turning+data+into+decisions;Shipping+live+products%2C+not+just+notebooks" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=820&lines=Building+GenAI+products+with+Python+%26+SQL;RAG+%7C+MCP+%7C+LangGraph+%7C+Agentic+AI;FinTech+%C3%97+AI+%E2%80%94+turning+data+into+decisions;Shipping+live+products%2C+not+just+notebooks" alt="Typing introduction"/>
 
 <br/>
 
@@ -11,7 +11,7 @@
 [![X](https://img.shields.io/badge/X-%40arigela__arvind-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/arigela_arvind)
 [![DreamJob](https://img.shields.io/badge/💼_DreamJob-Live-2C9CDB?style=for-the-badge)](https://dreamjob-two.vercel.app)
 [![Sports Auction](https://img.shields.io/badge/🏏_Sports_Auction-Live-E67E22?style=for-the-badge)](https://sportsauction.vercel.app)
-[![Profile Views](https://komarev.com/ghpvc/?username=Aravind1Kumar&style=for-the-badge&color=2C9CDB&label=PROFILE+VIEWS)](https://github.com/Aravind1Kumar)
+[![Profile Views](https://komarev.com/ghpvc/?username=Aravind1Kumar&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS)](https://github.com/Aravind1Kumar)
 
 <br/><br/>
 
