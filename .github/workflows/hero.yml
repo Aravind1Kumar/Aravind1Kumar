@@ -1,0 +1,25 @@
+name: Generate hero
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/make_hero.py
+      - .github/workflows/hero.yml
+permissions:
+  contents: write
+jobs:
+  hero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python scripts/make_hero.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero.png
+          git diff --cached --quiet || git commit -m "Generate single-box hero image with photo arch"
+          git push
