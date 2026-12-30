@@ -1,0 +1,3 @@
+import glob,re
+T=lambda s:re.sub(r'(<rect width="1200" height="(\d+)" rx="24" fill="url\(#bg\)"/>)',lambda m:m.group(1)+f'<rect width="1200" height="{m.group(2)}" rx="24" fill="url(#dots)"/><rect x="16" y="16" width="1168" height="{int(m.group(2))-32}" rx="16" fill="none" stroke="#f6c177" stroke-opacity="0.35"/>',s.replace('<linearGradient id="gold"','<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#c4b5fd" fill-opacity="0.15"/></pattern><linearGradient id="gold"',1),count=1)
+[open(p,'w').write(T(open(p).read())) for p in sorted(glob.glob('assets/0*.svg')) if 'id="dots"' not in open(p).read()]
