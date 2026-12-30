@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<style>.trace{stroke-dasharray:180 2600;animation:trace 6s linear infinite}@keyframes trace{to{stroke-dashoffset:-2780}}.spark{animation:rise 4s ease-in infinite}@keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:.9}100%{transform:translateY(-150px);opacity:0}}.fade{animation:fade 1.6s ease both}@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#12071f"/><stop offset="55%" stop-color="#2e1065"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient><linearGradient id="gold" x1="0" x2="1"><stop offset="0%" stop-color="#f6c177"/><stop offset="100%" stop-color="#c96f2e"/></linearGradient></defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<rect x="3" y="3" width="1194" height="334" rx="22" fill="none" stroke="#8b5cf6" stroke-opacity=".35" stroke-width="2"/>
+<rect class="trace" x="3" y="3" width="1194" height="334" rx="22" fill="none" stroke="#f6c177" stroke-width="3" stroke-linecap="round"/>
+<g fill="#f6c177"><circle class="spark" cx="1080" cy="300" r="3"/><circle class="spark" cx="1130" cy="315" r="2.4" style="animation-delay:1.2s"/><circle class="spark" cx="1025" cy="318" r="2" style="animation-delay:2.1s"/></g>
+<g class="fade"><text x="64" y="92" font-family="Georgia,serif" font-size="54" font-weight="700" fill="url(#gold)">01</text><text x="150" y="78" font-family="Arial" font-size="15" font-weight="700" letter-spacing="4" fill="#c4b5fd">ABOUT</text><text x="150" y="112" font-family="Georgia,serif" font-size="36" font-style="italic" fill="#ffffff">Hello, I’m Aravind.</text>
+<rect x="64" y="136" width="70" height="4" rx="2" fill="url(#gold)"/>
+<g font-family="Arial" font-size="20" fill="#ede9fe"><text x="64" y="182">GenAI Engineer with an MSc in FinTech from the University of Chester. I build</text><text x="64" y="214">practical AI products where finance, data and large language models meet —</text><text x="64" y="246">RAG pipelines, MCP tooling and LangGraph multi-agent workflows, shipped</text><text x="64" y="278">end-to-end: data → agent → API → polished front end → live demo.</text></g></g>
+</svg>
