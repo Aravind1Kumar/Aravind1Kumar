@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Aravind%20Kumar%20Arigela&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=GenAI%20Engineer%20%7C%20MSc%20FinTech%2C%20University%20of%20Chester&descAlignY=56&descSize=19" alt="Aravind Kumar Arigela — GenAI Engineer" width="100%"/>
+<img src="./assets/hero.svg" alt="Aravind Kumar Arigela — GenAI Engineer · FinTech" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=820&lines=Building+GenAI+products+with+Python+%26+SQL;RAG+%7C+MCP+%7C+LangGraph+%7C+Agentic+AI;FinTech+%C3%97+AI+%E2%80%94+turning+data+into+decisions;Shipping+live+products%2C+not+just+notebooks" alt="Typing introduction"/>
 
